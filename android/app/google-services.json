@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "620441613657",
+    "project_id": "gen-lang-client-0556145853",
+    "storage_bucket": "gen-lang-client-0556145853.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620441613657:android:b4cf2f0e692ac3ee608848",
+        "android_client_info": {
+          "package_name": "com.legadodosimortais.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "620441613657-oc4vadnee084trvehlf0mgoij2pm8985.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSTRq7vfFqObuFtWr57VV1NXK67MXGA9M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "620441613657-oc4vadnee084trvehlf0mgoij2pm8985.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
