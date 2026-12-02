@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "620441613657-cqekmn1i67grvlkg3kj6f71ba16eca80.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.legadodosimortais.app",
+            "certificate_hash": "34b55ccd456cb7ff16548989ecd1d3ae4df6154a"
+          }
+        },
+        {
           "client_id": "620441613657-oc4vadnee084trvehlf0mgoij2pm8985.apps.googleusercontent.com",
           "client_type": 3
         }
